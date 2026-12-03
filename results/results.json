@@ -1,0 +1,263 @@
+{
+  "classes": [
+    "Apple_Black_rot",
+    "Apple_healthy",
+    "Apple_rust",
+    "Apple_scab",
+    "Grape_Black_rot",
+    "Grape_Esca",
+    "Grape_healthy",
+    "Grape_spot"
+  ],
+  "counts": {
+    "Apple_Black_rot": 620,
+    "Apple_healthy": 1633,
+    "Apple_rust": 275,
+    "Apple_scab": 629,
+    "Grape_Black_rot": 1178,
+    "Grape_Esca": 1382,
+    "Grape_healthy": 422,
+    "Grape_spot": 1075
+  },
+  "duplicates": 7,
+  "invalid": [],
+  "resolutions": {
+    "(256, 256)": 7214
+  },
+  "splits": {
+    "test": 1081,
+    "validation": 1081,
+    "train": 9144
+  },
+  "train_target": 1143,
+  "experiments": [
+    {
+      "groups": 1,
+      "model": "SVM",
+      "accuracy": 0.9528214616096207,
+      "macro_f1": 0.9458359530962204
+    },
+    {
+      "groups": 1,
+      "model": "RF",
+      "accuracy": 0.9306197964847364,
+      "macro_f1": 0.9243169150525965
+    },
+    {
+      "groups": 2,
+      "model": "SVM",
+      "accuracy": 0.9546716003700277,
+      "macro_f1": 0.9460592867772535
+    },
+    {
+      "groups": 2,
+      "model": "RF",
+      "accuracy": 0.938945420906568,
+      "macro_f1": 0.9355943473674642
+    },
+    {
+      "groups": 3,
+      "model": "SVM",
+      "accuracy": 0.9509713228492137,
+      "macro_f1": 0.945406187144608
+    },
+    {
+      "groups": 3,
+      "model": "RF",
+      "accuracy": 0.9361702127659575,
+      "macro_f1": 0.9350503013993975
+    },
+    {
+      "groups": 4,
+      "model": "SVM",
+      "accuracy": 0.9703977798334875,
+      "macro_f1": 0.9708286428288229
+    },
+    {
+      "groups": 4,
+      "model": "RF",
+      "accuracy": 0.9518963922294172,
+      "macro_f1": 0.9541208855373456
+    }
+  ],
+  "best": [
+    "SVM",
+    4
+  ],
+  "test": {
+    "accuracy": 0.967622571692877,
+    "macro_f1": 0.9587032894402531
+  },
+  "per_class": {
+    "Apple_Black_rot": {
+      "precision": 0.9775280898876404,
+      "recall": 0.9354838709677419,
+      "f1-score": 0.9560439560439561,
+      "support": 93.0
+    },
+    "Apple_healthy": {
+      "precision": 0.991701244813278,
+      "recall": 0.9755102040816327,
+      "f1-score": 0.9835390946502057,
+      "support": 245.0
+    },
+    "Apple_rust": {
+      "precision": 0.8604651162790697,
+      "recall": 0.9024390243902439,
+      "f1-score": 0.8809523809523809,
+      "support": 41.0
+    },
+    "Apple_scab": {
+      "precision": 0.9278350515463918,
+      "recall": 0.9574468085106383,
+      "f1-score": 0.9424083769633508,
+      "support": 94.0
+    },
+    "Grape_Black_rot": {
+      "precision": 0.9388888888888889,
+      "recall": 0.9548022598870056,
+      "f1-score": 0.9467787114845938,
+      "support": 177.0
+    },
+    "Grape_Esca": {
+      "precision": 0.975609756097561,
+      "recall": 0.966183574879227,
+      "f1-score": 0.970873786407767,
+      "support": 207.0
+    },
+    "Grape_healthy": {
+      "precision": 0.984375,
+      "recall": 1.0,
+      "f1-score": 0.9921259842519685,
+      "support": 63.0
+    },
+    "Grape_spot": {
+      "precision": 0.9938271604938271,
+      "recall": 1.0,
+      "f1-score": 0.9969040247678018,
+      "support": 161.0
+    },
+    "accuracy": 0.967622571692877,
+    "macro avg": {
+      "precision": 0.9562787885008321,
+      "recall": 0.9614832178395611,
+      "f1-score": 0.9587032894402531,
+      "support": 1081.0
+    },
+    "weighted avg": {
+      "precision": 0.9681117785722857,
+      "recall": 0.967622571692877,
+      "f1-score": 0.9677528139404827,
+      "support": 1081.0
+    }
+  },
+  "confusion": [
+    [
+      87,
+      1,
+      0,
+      1,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      239,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      37,
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      90,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      169,
+      3,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      200,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      63,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      161
+    ]
+  ],
+  "errors": [
+    {
+      "path": "Apple/Apple_Black_rot/image (564).JPG",
+      "true": "Apple_Black_rot",
+      "pred": "Grape_Black_rot"
+    },
+    {
+      "path": "Apple/Apple_Black_rot/image (70).JPG",
+      "true": "Apple_Black_rot",
+      "pred": "Apple_healthy"
+    },
+    {
+      "path": "Apple/Apple_Black_rot/image (196).JPG",
+      "true": "Apple_Black_rot",
+      "pred": "Grape_Esca"
+    },
+    {
+      "path": "Apple/Apple_Black_rot/image (41).JPG",
+      "true": "Apple_Black_rot",
+      "pred": "Apple_scab"
+    },
+    {
+      "path": "Apple/Apple_healthy/image (1040).JPG",
+      "true": "Apple_healthy",
+      "pred": "Apple_rust"
+    }
+  ]
+}
