@@ -1,3 +1,15 @@
 .deps/
 __pycache__/
 *.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+~$*
+Thumbs.db
+.DS_Store
